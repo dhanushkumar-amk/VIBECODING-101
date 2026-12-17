@@ -7,10 +7,11 @@ Before starting implementation:
 2. Read RULES.md completely.
 3. Read SECURITY.md completely.
 4. Read README.md completely.
-5. Inspect the current repository structure.
-6. Understand the project requirements, architecture, technology stack and security constraints.
-7. Identify conflicting requirements, missing information and potential technical risks.
-8. Summarize your understanding of the project.
+5. read asserts.md
+6. Inspect the current repository structure.
+7. Understand the project requirements, architecture, technology stack and security constraints.
+8. Identify conflicting requirements, missing information and potential technical risks.
+9. Summarize your understanding of the project.
 
 Ask me clarification questions if necessary.
 
